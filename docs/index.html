@@ -1,0 +1,95 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ApexPad — Your phone. Your F1 wheel.</title><meta name="description" content="Turn an Android phone into an F1 steering wheel for your PC. Bluetooth direct, Wi-Fi and wired.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09090b;color:#fafafa;font-family:Inter,ui-sans-system,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:8px 0 28px}.brand{display:flex;gap:10px;align-items:center;font-weight:800}.brand img{width:38px;height:38px;object-fit:contain}
+.badge{display:inline-flex;border:1px solid #27272a;background:#18181b;color:#d4d4d8;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:8px;padding:11px 18px;font-weight:700;font-size:14px;border:1px solid #27272a;background:#18181b;cursor:pointer;transition:.15s}
+.btn:hover{transform:translateY(-1px);border-color:#3f3f46}.primary{background:#a3e635;color:#09090b;border-color:#a3e635}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}@media(max-width:820px){.hero{grid-template-columns:1fr}}
+h1{font-size:clamp(42px,7vw,76px);line-height:.95;letter-spacing:-.04em;margin:16px 0}h1 span{color:#a3e635}
+.lead{color:#a1a1aa;font-size:18px;line-height:1.6}.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.card{background:#0c0c0e;border:1px solid #27272a;border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.card h2{margin:0 0 6px;font-size:24px;letter-spacing:-.02em}.muted{color:#a1a1aa;font-size:14px;line-height:1.6}
+.tabs{display:grid;grid-template-columns:1fr 1fr 1fr;background:#18181b;border:1px solid #27272a;border-radius:10px;padding:4px;margin:18px 0}
+.tabs button{border:0;background:transparent;color:#a1a1aa;padding:10px;border-radius:7px;font-weight:700;cursor:pointer}.tabs button.active{background:#fafafa;color:#09090b}
+.panel{min-height:118px}.panel b{color:#a3e635}.divider{display:flex;align-items:center;gap:12px;color:#71717a;font-size:12px;margin:18px 0}.divider:before,.divider:after{content:"";height:1px;background:#27272a;flex:1}
+section{margin:56px 0}h2.sec{font-size:34px;letter-spacing:-.03em;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:820px){.shots{grid-template-columns:1fr}}
+.shots img,.banner{width:100%;border-radius:14px;border:1px solid #27272a;display:block}
+.wheel{font-size:92px;text-align:center;transition:transform .08s linear;line-height:1.2}
+input[type=range]{width:100%;accent-color:#a3e635}.deg{text-align:center;font-size:28px;font-weight:800;color:#a3e635}
+.f1grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}@media(max-width:640px){.f1grid{grid-template-columns:1fr 1fr}}
+.f1{padding:22px 10px;border-radius:14px;border:1px solid #27272a;background:#18181b;color:#fff;font-weight:900;cursor:pointer;font-size:18px}
+.f1:active,.f1.sel{outline:2px solid #a3e635}.tip{margin-top:16px;background:#18181b;border:1px solid #27272a;border-radius:10px;padding:16px;color:#d4d4d8;min-height:56px}
+.bar{height:12px;background:#27272a;border-radius:99px;overflow:hidden;margin:8px 0 18px}.fill{height:100%;width:0;background:#a3e635;border-radius:99px;transition:width 1.2s ease}
+footer{border-top:1px solid #27272a;color:#71717a;padding:28px 0;font-size:14px}
+</style></head><body><div class="wrap">
+<nav><div class="brand"><img src="logo.png" alt="ApexPad logo">ApexPad</div><div class="row" style="margin:0"><a class="btn" href="https://github.com/xorudra/apexpad">GitHub</a><a class="btn primary" href="https://github.com/xorudra/apexpad/releases/latest/download/ApexPad.apk">Download</a></div></nav>
+
+<div class="hero"><div>
+<span class="badge">● Android 9+ · Windows PC · Free</span>
+<h1>Your phone.<br><span>Your F1 wheel.</span></h1>
+<p class="lead">Connect → Drive. Bluetooth direct with nothing installed on the PC, tilt + touch steering, analog pedals and real F1 buttons.</p>
+<div class="row"><a class="btn primary" href="https://github.com/xorudra/apexpad/releases/latest/download/ApexPad.apk">⬇ Download ApexPad.apk</a><a class="btn" href="#try">Try interactive demo</a></div>
+<p class="muted">Inbuilt updates inside the app. No keyboard wrist pain.</p>
+</div>
+
+<div class="card" aria-label="Connect card">
+<div style="text-align:center"><img src="logo.png" width="72" alt=""><h2>Connect your device</h2><p class="muted">Gamepad opens only after connection.</p></div>
+<div class="tabs" role="tablist">
+<button class="active" data-mode="bt">BLUETOOTH</button><button data-mode="wifi">WI-FI</button><button data-mode="wired">WIRED</button></div>
+<div class="panel" id="panel"></div>
+<div class="divider">OR</div>
+<a class="btn primary" style="width:100%" href="https://github.com/xorudra/apexpad/releases/latest/download/ApexPad.apk">Download ApexPad.apk</a>
+<p class="muted" style="text-align:center">Latest release · updates itself in-app</p>
+</div></div>
+
+<section><img class="banner" src="banner.png" alt="ApexPad banner"></section>
+
+<section id="try"><h2 class="sec">Try it here</h2><p class="muted">Move the steering slider. Tap the F1 buttons.</p>
+<div class="grid">
+<div class="card"><h2>Steering demo</h2><div class="wheel" id="wheel">◎</div><div class="deg" id="deg">0°</div>
+<input id="steer" type="range" min="-90" max="90" value="0" aria-label="Steering angle">
+<p class="muted">In the app: tilt, touch, or both together.</p></div>
+<div class="card" style="grid-column:span 2"><h2>F1 buttons</h2>
+<div class="f1grid">
+<button class="f1" data-tip="DRS: opens the rear wing for more speed on straights.">DRS</button>
+<button class="f1" data-tip="ERS: extra electric power boost when you need it.">ERS</button>
+<button class="f1" data-tip="GEAR+: shift up to the next gear.">GEAR+</button>
+<button class="f1" data-tip="GEAR−: shift down to the previous gear.">GEAR−</button>
+<button class="f1" data-tip="PIT: pit limiter / pit request.">PIT</button>
+<button class="f1" data-tip="RADIO: talk to your race engineer.">RADIO</button>
+<button class="f1" data-tip="MFD: multi-function display menu.">MFD</button>
+<button class="f1" data-tip="LOOK: look left / right / behind.">LOOK</button>
+</div><div class="tip" id="tip">Hold any button in the app to see its working. Tap one here.</div></div>
+</div></section>
+
+<section><h2 class="sec">Screenshots</h2><div class="shots">
+<img src="connect.png" alt="ApexPad connect screen"><img src="steering.png" alt="ApexPad steering screen"></div></section>
+
+<section><h2 class="sec">Latency, honestly</h2><p class="muted">Best-case ranges. Real delay depends on your phone, PC and connection. No zero-latency claims.</p>
+<div class="card">
+<b>Wired</b> <span class="muted">~2–5 ms best</span><div class="bar"><div class="fill" data-w="18%"></div></div>
+<b>Wi-Fi</b> <span class="muted">~3–8 ms best</span><div class="bar"><div class="fill" data-w="32%"></div></div>
+<b>Bluetooth</b> <span class="muted">~8–15 ms best</span><div class="bar"><div class="fill" data-w="58%"></div></div>
+</div></section>
+
+<footer>ApexPad · <a href="https://github.com/xorudra/apexpad">github.com/xorudra/apexpad</a> · Bluetooth is a generic gamepad — Steam Input helps auto-mapping; extra F1 buttons may need one-time assignment in game.</footer>
+</div>
+<script>
+const modes={
+bt:"<b>Bluetooth direct.</b><p class='muted'>Pairs like a real gamepad. Nothing installed on the PC. Remembered PC auto-connects next time.</p>",
+wifi:"<b>Wi-Fi mode.</b><p class='muted'>PC receiver file is inside the app. Send it to the PC from the phone, run START.bat, then Scan PC.</p>",
+wired:"<b>Wired mode.</b><p class='muted'>USB tethering + the same PC receiver file from inside the app. Lowest delay.</p>"};
+const panel=document.getElementById('panel');panel.innerHTML=modes.bt;
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');panel.innerHTML=modes[b.dataset.mode]});
+const steer=document.getElementById('steer'),wheel=document.getElementById('wheel'),deg=document.getElementById('deg');
+steer.oninput=()=>{wheel.style.transform=`rotate(${steer.value}deg)`;deg.textContent=steer.value+'°'};
+const tip=document.getElementById('tip');
+document.querySelectorAll('.f1').forEach(b=>b.onclick=()=>{document.querySelectorAll('.f1').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');tip.textContent=b.dataset.tip});
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.style.width=e.target.dataset.w})).observe(document.querySelector('.card:last-of-type')||document.body);
+document.querySelectorAll('.fill').forEach(f=>setTimeout(()=>f.style.width=f.dataset.w,600));
+</script></body></html>
