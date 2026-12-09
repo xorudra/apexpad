@@ -1,179 +1,220 @@
 <div align="center">
 
-<img src="logo.png" alt="ApexPad logo" width="160" />
-
-# ApexPad
-
-### Your phone. Your F1 wheel.
-
-Turn an Android phone into a racing controller for your PC — tilt or touch steering,
-analog throttle and brake, and real F1-style buttons.
+<img src="banner.png" alt="ApexPad — Your phone. Your F1 wheel." width="100%"/>
 
 <br/>
 
-[![Download ApexPad](https://img.shields.io/badge/⬇_Download-ApexPad.apk-a3e635?style=for-the-badge&logo=android&logoColor=black)](https://github.com/xorudra/apexpad/releases/latest)
-[![Latest release](https://img.shields.io/github/v/release/xorudra/apexpad?style=for-the-badge&color=111111&label=version)](https://github.com/xorudra/apexpad/releases/latest)
-[![Platform](https://img.shields.io/badge/Android-9%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#requirements)
+<a href="https://github.com/xorudra/apexpad/releases/latest"><img src="https://img.shields.io/github/v/release/xorudra/apexpad?style=for-the-badge&color=a3e635&labelColor=111827&label=Latest" alt="Latest release"/></a>
+<a href="https://github.com/xorudra/apexpad/releases/latest"><img src="https://img.shields.io/badge/Download-ApexPad.apk-a3e635?style=for-the-badge&logo=android&logoColor=black&labelColor=111827" alt="Download ApexPad.apk"/></a>
+<img src="https://img.shields.io/badge/Android-9%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=111827" alt="Android 9+"/>
+<img src="https://img.shields.io/badge/Windows-PC-00adef?style=for-the-badge&logo=windows&logoColor=white&labelColor=111827" alt="Windows PC"/>
 
-<br/>
+<br/><br/>
 
-<img src="connect.png" alt="ApexPad connect screen" width="760" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=A3E635&center=true&vCenter=true&width=760&lines=Your+phone.+Your+F1+wheel.;Bluetooth+direct.+Nothing+on+the+PC.;Tilt+steering+%2B+real+F1+buttons.;DRS+%C2%B7+ERS+%C2%B7+GEAR%2B+%C2%B7+GEAR-+%C2%B7+PIT" alt="ApexPad highlights"/>
+
+### 🏎️ Turn an Android phone into an F1 steering wheel for your PC
+
+**Connect → Drive.** No keyboard wrist pain. No extra controller to buy.
+
+[⬇️ Download ApexPad](https://github.com/xorudra/apexpad/releases/latest) ·
+[📸 Screenshots](#-screenshots) ·
+[🎮 Controls](#-controls) ·
+[⚡ Latency](#-latency-honest-numbers) ·
+[❓ FAQ](#-faq)
 
 </div>
 
 ---
 
-## 🏎️ What is ApexPad?
+## ✨ Why ApexPad?
 
-ApexPad is a phone controller built for F1-style racing on PC. No keyboard wrist
-pain, no extra hardware — your phone becomes the steering wheel.
-
-- 🎮 **Bluetooth gamepad** — phone pairs directly with the PC, nothing to install on the PC
-- 📶 **Wi-Fi / Wired modes** — the PC receiver file is built into the app; send it to your PC from inside ApexPad
-- 🕹️ **Tilt + touch steering** — steer by tilting the phone, touching, or both
-- 🦶 **Analog pedals** — slide LT for brake/reverse, RT for throttle
-- 🔴 **Real F1 buttons** — DRS, ERS, GEAR+, GEAR−, PIT, RADIO, MFD, LOOK and more
-- 💡 **Hold-to-learn** — hold any button and ApexPad shows what it does
-- 🔄 **Inbuilt updates** — the app checks GitHub and updates itself
-- ⚡ **Fast input** — instant send on touch, up to 1000 updates/second
-
-<div align="center">
-<img src="steering.png" alt="ApexPad steering screen" width="760" />
-</div>
-
----
-
-## ⬇️ Download
-
-**[Download the latest ApexPad.apk](https://github.com/xorudra/apexpad/releases/latest)**
-
-1. Download `ApexPad.apk` on your Android phone
-2. Open it and allow install when Android asks
-3. Open ApexPad and pick how to connect
-
----
-
-## 🔌 Connect modes
-
-| Mode | How it works | PC setup |
+|  | Feature | What it means |
 |---|---|---|
-| **Bluetooth** | Phone registers as a Bluetooth gamepad and pairs directly with the PC | None — pair once, auto-connects after |
-| **Wi-Fi** | Phone and PC on the same Wi-Fi; PC receiver presents a virtual Xbox controller | Receiver file is inside the app — send/download it from the Wi-Fi screen, then run `START.bat` on the PC |
-| **Wired** | USB cable + USB tethering, same receiver as Wi-Fi | Same as Wi-Fi |
+| 📱 | **Phone becomes the wheel** | Full F1-style steering screen on your Android phone |
+| 🔵 | **Bluetooth direct** | Phone pairs to the PC like a real gamepad — nothing installed on the PC |
+| 📶 | **Wi-Fi & wired modes** | PC receiver file is built inside the app — send it to the PC from the phone |
+| 🧭 | **Tilt + touch steering** | Tilt the phone, use the stick, or both together |
+| 🎛️ | **Real F1 buttons** | DRS, ERS, GEAR+, GEAR−, PIT, RADIO, MFD, LOOK, DIFF, BIAS |
+| 🦶 | **Analog pedals** | LT = brake / reverse, RT = throttle, slide for analog value |
+| 💡 | **Hold-to-learn** | Hold any button and the app shows what it does |
+| 🔄 | **Inbuilt updates** | The app checks GitHub and updates itself — no manual re-downloads |
+| ⚡ | **Fast input** | Instant send on touch, high-rate updates, no steering smoothing delay |
 
-> **Tip:** Bluetooth is the simplest start. Wi-Fi/Wired give an exact Xbox-style
-> controller that games auto-detect.
+---
+
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="connect.png" alt="Connect screen" width="100%"/><br/><b>1 · Connect your device</b><br/>Bluetooth, Wi-Fi or Wired</td>
+    <td align="center" width="50%"><img src="steering.png" alt="F1 steering screen" width="100%"/><br/><b>2 · Drive</b><br/>F1 wheel, sticks, pedals, dials</td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Install in 1 minute
+
+1. **Download** [`ApexPad.apk`](https://github.com/xorudra/apexpad/releases/latest) from the latest release.
+2. **Install** it on your Android phone (allow installs from your browser/files app if Android asks).
+3. **Open ApexPad** and tap **BLUETOOTH**.
+4. On the PC, open **Windows Bluetooth settings → Add device → ApexPad** and pair once.
+5. The steering screen opens automatically after connection. **Drive.** 🏁
+
+> 💡 After the first pairing, ApexPad remembers your PC and reconnects automatically.
 
 <details>
-<summary><b>Bluetooth pairing steps</b></summary>
+<summary><b>📶 Using Wi-Fi or Wired instead?</b></summary>
 
 <br/>
 
-1. Open ApexPad → tap **BLUETOOTH** → allow Bluetooth permissions
-2. On the PC: Windows Settings → Bluetooth → Add device → **ApexPad**
-3. Pick your PC in ApexPad — the steering screen opens after connection
-4. Next time, ApexPad remembers your PC and reconnects automatically
+Wi-Fi and wired modes need a small receiver running on the PC — and that file is **already inside the app**:
 
-For Steam games, turn **Steam Input ON** so the game sees ApexPad as an Xbox-style
-controller and buttons auto-fetch. Extra F1 buttons may need a one-time assignment
-inside the game.
+1. Tap **WI-FI** or **WIRED** in ApexPad.
+2. Choose **Send PC file** (Bluetooth share to the PC) or **Download PC file** (saved to phone Downloads).
+3. On the PC, unzip it and run **`START.bat`**.
+4. Back in the app, tap **Scan PC** and pick your PC.
+5. For wired mode, connect the USB cable and turn on **USB tethering** on the phone first.
 
 </details>
 
 <details>
-<summary><b>Wi-Fi / Wired steps</b></summary>
+<summary><b>🎮 Game not detecting buttons?</b></summary>
 
 <br/>
 
-1. Open ApexPad → tap **WI-FI** or **WIRED**
-2. Tap **Send PC file** (Bluetooth share) or **Download PC file**
-3. On the PC, unzip and run `START.bat`
-4. Back in ApexPad, tap **Scan PC** and pick your PC
-
-Wired mode also needs USB tethering turned on in the phone settings.
+Over Bluetooth, ApexPad appears as a **generic Bluetooth gamepad**. Most games accept it directly. For Steam games, turn on **Steam Input** for the game — Steam then presents ApexPad to the game as an Xbox-style controller and standard controls map automatically. Extra F1-specific buttons may still need a one-time assignment inside the game's control settings.
 
 </details>
 
 ---
 
-## 🎛️ Controls
+## 🔌 How it works
+
+```mermaid
+flowchart LR
+    A["📱 ApexPad app"] -->|Bluetooth HID gamepad| B["🖥️ Windows PC"]
+    A -->|Wi-Fi / Wired| C["📦 PC receiver<br/>(file inside the app)"]
+    C --> D["🎮 Virtual Xbox controller"]
+    B --> E["🏎️ F1 / your game"]
+    D --> E
+```
+
+| Mode | PC setup | Best for |
+|---|---|---|
+| 🔵 **Bluetooth** | None — pair once | Fastest setup, nothing on the PC |
+| 📶 **Wi-Fi** | Receiver file from inside the app | Xbox-style controller in games |
+| 🔌 **Wired** | Receiver + USB cable + USB tethering | Lowest, most stable latency |
+
+---
+
+## 🎮 Controls
 
 | Control | Working |
 |---|---|
-| Tilt / left stick | Steering |
-| **LT · BRAKE / REV** | Analog brake and reverse (slide) |
-| **RT · THROTTLE** | Analog throttle (slide) |
-| **GEAR+ / GEAR−** | Gear up / gear down |
-| **DRS** | Opens the rear wing for more speed |
-| **ERS** | Extra electric power boost |
-| **PIT** | Pit stop / box call |
-| **RADIO** | Talk to race engineer |
-| **MFD** | Race settings menu |
-| **LOOK** | Look back / around |
-| **N / P** | Neutral (View) / Pit limiter (Menu) |
-| **K1 / OIL** | Left bumper / Right bumper |
-| **DIFF / MODE / BIAS** | Colour rotary dials |
-| **☰ menu** | TOUCH · TILT · BOTH · INVERT steering modes |
+| 🧭 **Tilt / Left stick (L3)** | Steering |
+| 🕹️ **Right stick (R3)** | Camera / look around |
+| 🟥 **LT · BRAKE / REV** | Analog brake, reverse when stopped |
+| 🟩 **RT · THROTTLE** | Analog throttle |
+| 🔼 **GEAR+** / 🔽 **GEAR−** | Gear up / gear down |
+| 🪽 **DRS** | Open rear wing for more speed |
+| ⚡ **ERS** | Electric power boost |
+| 🛠️ **PIT** | Pit stop / box call |
+| 📻 **RADIO** | Talk to race engineer |
+| 🖥️ **MFD** | Race settings menu |
+| 👀 **LOOK** | Look back / around |
+| 🎚️ **DIFF / MODE / BIAS** | Differential, mode and brake-balance dials |
+| ☰ **Menu** | TOUCH · TILT · BOTH · INVERT steering modes |
 
-Hold any button for half a second to see its working on screen.
-
----
-
-## ⚡ Latency, honestly
-
-Zero latency is not physically possible on any controller — even wired ones have
-some. ApexPad is built to stay as close to zero as the hardware allows:
-
-| Mode | Typical latency |
-|---|---|
-| Wired | ~2–5 ms best case |
-| Wi-Fi | ~3–8 ms best case, 8–20 ms normal |
-| Bluetooth | ~8–15 ms best case, 15–30 ms normal |
-
-Touch input is sent instantly, steering has no smoothing delay, and the tilt
-sensor runs in fastest mode.
+> 💡 **Hold any button** on the steering screen to see its working right inside the app.
 
 ---
 
-## 🔄 Updates
+## ⚡ Latency (honest numbers)
 
-ApexPad updates itself — no need to hunt for new files.
+Zero latency is not physically possible on any controller — even wired ones have some. ApexPad pushes input as fast as the phone allows: instant send on touch, high-rate updates, and no steering smoothing.
 
-- The app checks for a new version when it opens
-- Or tap **UPDATE** on the starting screen any time
-- New versions download from [GitHub Releases](https://github.com/xorudra/apexpad/releases)
-  and install over the old one, keeping your settings
+| Connection | Best case | Typical |
+|---|---|---|
+| 🔌 Wired | ~2–5 ms | ~5–10 ms |
+| 📶 Wi-Fi | ~3–8 ms | ~8–20 ms |
+| 🔵 Bluetooth | ~8–15 ms | ~15–30 ms |
 
-The PC receiver file for Wi-Fi/Wired is inside the app, so it updates together
-with ApexPad — just send the new file to your PC after an update.
+*Actual latency depends on the phone, PC Bluetooth/Wi-Fi hardware, distance and interference.*
 
 ---
 
-## 📱 Requirements
+## 🔄 Inbuilt updates
 
-- Android 9 (API 28) or newer
-- A Windows PC with Bluetooth (for Bluetooth mode)
-- Same Wi-Fi network or USB cable (for Wi-Fi/Wired modes)
+ApexPad updates itself:
+
+- ✅ Auto-checks for a new version when the app opens
+- ✅ **UPDATE** button on the connect screen for a manual check
+- ✅ Downloads the new `ApexPad.apk` from GitHub Releases and installs it
+- ✅ The Wi-Fi/Wired PC file inside the app updates with it
+
+---
+
+## ❓ FAQ
 
 <details>
-<summary><b>Troubleshooting</b></summary>
-
+<summary><b>Do I need to install anything on the PC?</b></summary>
 <br/>
-
-- **PC not found on Wi-Fi/Wired** — make sure `START.bat` is running on the PC
-  and both devices are on the same Wi-Fi (or USB tethering is on for Wired).
-- **Bluetooth pairing fails** — remove ApexPad from Windows Bluetooth devices,
-  then pair again from Windows Settings.
-- **Buttons not auto-detected in game** — enable Steam Input for Steam games,
-  or assign the extra F1 buttons once inside the game's control settings.
-- **Steering feels reversed** — open the ☰ menu and toggle **INVERT**.
-
+Not for Bluetooth — the phone pairs directly like a real controller. Wi-Fi and wired modes use a receiver file, and that file is built inside the app so you can send it to the PC from the phone.
 </details>
+
+<details>
+<summary><b>Which games does it work with?</b></summary>
+<br/>
+Any PC game that accepts a gamepad. It is designed around F1-style controls. On Steam, enabling Steam Input gives the smoothest auto-mapping.
+</details>
+
+<details>
+<summary><b>Does vibration work?</b></summary>
+<br/>
+The app can vibrate if the host sends rumble data back. Support depends on the connection mode and game, so it is not guaranteed in every setup.
+</details>
+
+<details>
+<summary><b>What do I need?</b></summary>
+<br/>
+An Android 9+ phone with Bluetooth and a Windows PC. Wi-Fi mode needs both devices on the same network; wired mode needs a USB cable with USB tethering on.
+</details>
+
+---
+
+## 🗺️ Roadmap
+
+- [x] Bluetooth HID gamepad — direct, nothing on the PC
+- [x] F1 wheel UI with real buttons, dials and analog pedals
+- [x] Tilt + touch steering, hold-to-learn tooltips
+- [x] Wi-Fi / wired modes with PC file inside the app
+- [x] Inbuilt updates from GitHub Releases
+- [ ] More layout options
+- [ ] Per-game button profiles
+- [ ] iOS version
+
+---
+
+## 🤝 Contributing
+
+Issues and ideas are welcome — open an [issue](https://github.com/xorudra/apexpad/issues) with your phone model, connection mode and what happened. Pull requests that keep input fast and the UI clean are appreciated.
+
+---
+
+## 📄 License
+
+No license file yet — all rights reserved by the author until one is added. You are welcome to download and use the app from the releases page.
 
 ---
 
 <div align="center">
 
-**ApexPad** — connect, drive. 🏁
+<img src="logo.png" alt="ApexPad logo" width="72"/>
+
+### ApexPad — Your phone. Your F1 wheel. 🏎️
+
+[⬇️ Download latest release](https://github.com/xorudra/apexpad/releases/latest) · Made with ❤️ for racing fans
 
 </div>
