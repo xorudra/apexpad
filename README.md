@@ -14,7 +14,7 @@ Tilt + touch steering.
 
 <a href="https://github.com/xorudra/apexpad/releases/latest/download/ApexPad.apk"><img src="https://img.shields.io/badge/Download-ApexPad.apk-a3e635?style=for-the-badge&labelColor=09090b" alt="Download ApexPad.apk"/></a>
 
-[Install](#-install) · [Controls](#-controls) · [FAQ](#-faq)
+[Install](#install) · [Controls](#controls) · [FAQ](#faq)
 
 </div>
 
@@ -59,16 +59,19 @@ ApexPad remembers your PC and reconnects.
 
 <details open>
 <summary><b> Hold-to-learn</b></summary>
+
 Hold any button on the steering screen and ApexPad shows its working. First-connect popup included, with <b>Don’t show me again</b>.
 </details>
 
 <details>
 <summary><b> Wi-Fi / Wired PC file</b></summary>
+
 The PC receiver file is <b>inside the app</b>. Tap <b>WI-FI</b> or <b>WIRED</b> → <b>Send PC file</b> / <b>Download PC file</b> → run <code>START.bat</code> on PC → <b>Scan PC</b>.
 </details>
 
 <details>
 <summary><b> Steam Input</b></summary>
+
 Bluetooth mode is a generic gamepad. For Steam games, enable <b>Steam Input</b> for Xbox-style auto-mapping. Extra F1 buttons may need one-time assignment in game settings.
 </details>
 
@@ -76,13 +79,13 @@ Bluetooth mode is a generic gamepad. For Steam games, enable <b>Steam Input</b> 
 
 ## Install
 
-> **1 minute. Bluetooth needs nothing on the PC.**| Step | Do this |
-|:--|:--|
-| **1**| Download [`ApexPad.apk`](https://github.com/xorudra/apexpad/releases/latest/download/ApexPad.apk) |
-| **2**| Install on Android phone |
-| **3**| Open ApexPad → tap **BLUETOOTH**|
-| **4**| Windows Bluetooth → **Add device → ApexPad**|
-| **5**| Steering screen opens. **Drive.**|
+1 minute. Bluetooth needs nothing on the PC.
+
+1. Download [`ApexPad.apk`](https://github.com/xorudra/apexpad/releases/latest/download/ApexPad.apk)
+2. Install on Android phone
+3. Open ApexPad, tap **BLUETOOTH**
+4. Windows Bluetooth, **Add device**, select **ApexPad**
+5. Steering screen opens. **Drive.**
 
 ---
 
@@ -115,7 +118,7 @@ Bluetooth mode is a generic gamepad. For Steam games, enable <b>Steam Input</b> 
 | **DIFF / MODE / BIAS**| Setup dials |
 | **Menu**| TOUCH · TILT · BOTH · INVERT |
 
-> **Hold any button**to see its working inside the app.
+> **Hold any button** to see its working inside the app.
 
 ---
 
@@ -135,7 +138,7 @@ Zero latency is not physically possible on any controller. ApexPad sends input i
 
 ## Inbuilt updates
 - Auto-checks when the app opens
-- **UPDATE**button on the connect screen
+- **UPDATE** button on the connect screen
 - Downloads new `ApexPad.apk` from GitHub Releases
 - PC file inside the app updates with it
 
@@ -145,21 +148,25 @@ Zero latency is not physically possible on any controller. ApexPad sends input i
 
 <details>
 <summary><b>Install anything on the PC?</b></summary>
+
 Not for Bluetooth. Wi-Fi and wired use a receiver file built inside the app — send it to the PC from the phone.
 </details>
 
 <details>
 <summary><b>Which games work?</b></summary>
+
 Any PC game that accepts a gamepad, designed around F1 controls. On Steam, enable Steam Input for auto-mapping.
 </details>
 
 <details>
 <summary><b>Does vibration work?</b></summary>
+
 The app can vibrate if the host sends rumble back. It depends on connection mode and game, so it is not guaranteed.
 </details>
 
 <details>
 <summary><b>What do I need?</b></summary>
+
 Android 9+ phone with Bluetooth and a Windows PC. Wi-Fi needs the same network; wired needs USB tethering.
 </details>
 
