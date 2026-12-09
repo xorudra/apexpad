@@ -267,8 +267,6 @@ No license file yet — all rights reserved by the author until one is added. Yo
 
 <img src="logo.png" alt="ApexPad logo" width="72"/>
 
-### ApexPad — Your phone. Your F1 wheel. 🏎️
-
 [⬇️ Download latest release](https://github.com/xorudra/apexpad/releases/latest) · Made with ❤️ for racing fans
 
 </div>
