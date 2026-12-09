@@ -1,30 +1,17 @@
 <div align="center">
-
 <img src="logo.png" alt="ApexPad logo" width="180"/>
-
-<br/>
-
 <a href="https://github.com/xorudra/apexpad/releases/latest"><img src="https://img.shields.io/github/v/release/xorudra/apexpad?style=flat-square&color=a3e635&labelColor=09090b&label=version" alt="Latest version"/></a>
 <img src="https://img.shields.io/badge/platform-Android_9%2B-09090b?style=flat-square&labelColor=27272a&color=09090b" alt="Android 9+"/>
 <img src="https://img.shields.io/badge/PC-Windows-09090b?style=flat-square&labelColor=27272a&color=09090b" alt="Windows PC"/>
 <img src="https://img.shields.io/badge/connection-Bluetooth_·_Wi--Fi_·_Wired-09090b?style=flat-square&labelColor=27272a&color=09090b" alt="Bluetooth Wi-Fi Wired"/>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=A3E635&center=true&vCenter=true&width=720&lines=Your+phone.+Your+F1+wheel.;Connect+%E2%86%92+Drive.;Bluetooth+direct.+Nothing+on+the+PC." alt="ApexPad"/>
-
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=A3E635&center=true&vCenter=true&width=720&lines=Connect+%E2%86%92+Drive.;Bluetooth+direct.+Nothing+on+the+PC." alt="ApexPad"/>
 <h3>Turn your Android phone into an F1 steering wheel</h3>
-
 <p><sub>Clean connect screen. Real F1 buttons. Tilt + touch steering.<br/>No keyboard wrist pain. No extra controller to buy.</sub></p>
-
 <a href="https://github.com/xorudra/apexpad/releases/latest/download/ApexPad.apk"><img src="https://img.shields.io/badge/Download-ApexPad.apk-a3e635?style=for-the-badge&labelColor=09090b" alt="Download ApexPad.apk"/></a>
 &nbsp;
 <a href="#-install"><img src="https://img.shields.io/badge/Install_guide-18181b?style=for-the-badge&labelColor=09090b&color=27272a" alt="Install guide"/></a>
 &nbsp;
 <a href="#-controls"><img src="https://img.shields.io/badge/Controls-18181b?style=for-the-badge&labelColor=09090b&color=27272a" alt="Controls"/></a>
-
-<br/><br/>
-
 <sub>
 <a href="#-connect">Connect</a> ·
 <a href="#-screenshots">Screenshots</a> ·
@@ -33,7 +20,6 @@
 <a href="#-latency">Latency</a> ·
 <a href="#-faq">FAQ</a>
 </sub>
-
 </div>
 
 ---
@@ -50,23 +36,11 @@
 ### Connect your device
 
 <sub>Gamepad opens only after connection.</sub>
-
-<br/><br/>
-
 <a href="#-install"><img src="https://img.shields.io/badge/BLUETOOTH-direct_·_nothing_on_PC-a3e635?style=for-the-badge&labelColor=09090b" alt="Bluetooth"/></a>
-
-<br/><br/>
-
 <sub>— or —</sub>
-
-<br/><br/>
-
 <a href="#-install"><img src="https://img.shields.io/badge/WI--FI-PC_file_inside_app-18181b?style=for-the-badge&labelColor=09090b&color=27272a" alt="Wi-Fi"/></a>
 &nbsp;
 <a href="#-install"><img src="https://img.shields.io/badge/WIRED-USB_·_lowest_latency-18181b?style=for-the-badge&labelColor=09090b&color=27272a" alt="Wired"/></a>
-
-<br/><br/>
-
 <sub><kbd>Bluetooth</kbd> <kbd>Wi-Fi</kbd> <kbd>Wired</kbd> &nbsp;·&nbsp; remembers your PC · auto-reconnect</sub>
 
 </td></tr>
@@ -110,19 +84,16 @@
 
 <details open>
 <summary><b>💡 Hold-to-learn</b></summary>
-<br/>
 Hold any button on the steering screen and ApexPad shows its working. First-connect popup included, with <b>Don’t show me again</b>.
 </details>
 
 <details>
 <summary><b>📶 Wi-Fi / Wired PC file</b></summary>
-<br/>
 The PC receiver file is <b>inside the app</b>. Tap <b>WI-FI</b> or <b>WIRED</b> → <b>Send PC file</b> / <b>Download PC file</b> → run <code>START.bat</code> on PC → <b>Scan PC</b>.
 </details>
 
 <details>
 <summary><b>🎮 Steam Input</b></summary>
-<br/>
 Bluetooth mode is a generic gamepad. For Steam games, enable <b>Steam Input</b> for Xbox-style auto-mapping. Extra F1 buttons may need one-time assignment in game settings.
 </details>
 
@@ -214,25 +185,21 @@ ApexPad updates itself:
 
 <details>
 <summary><b>Do I need to install anything on the PC?</b></summary>
-<br/>
 Not for Bluetooth — the phone pairs directly like a real controller. Wi-Fi and wired modes use a receiver file, and that file is built inside the app so you can send it to the PC from the phone.
 </details>
 
 <details>
 <summary><b>Which games does it work with?</b></summary>
-<br/>
 Any PC game that accepts a gamepad. It is designed around F1-style controls. On Steam, enabling Steam Input gives the smoothest auto-mapping.
 </details>
 
 <details>
 <summary><b>Does vibration work?</b></summary>
-<br/>
 The app can vibrate if the host sends rumble data back. Support depends on the connection mode and game, so it is not guaranteed in every setup.
 </details>
 
 <details>
 <summary><b>What do I need?</b></summary>
-<br/>
 An Android 9+ phone with Bluetooth and a Windows PC. Wi-Fi mode needs both devices on the same network; wired mode needs a USB cable with USB tethering on.
 </details>
 
