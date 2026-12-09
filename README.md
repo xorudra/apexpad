@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="ApexPad — Your phone. Your F1 wheel." width="100%"/>
+<img src="hero-card.png" alt="ApexPad connect card — shadcn style" width="100%"/>
 
 <br/>
 
@@ -51,6 +51,16 @@
     <td align="center" width="50%"><img src="steering.png" alt="F1 steering screen" width="100%"/><br/><b>2 · Drive</b><br/>F1 wheel, sticks, pedals, dials</td>
   </tr>
 </table>
+
+---
+
+
+## 🗂️ Explore ApexPad
+
+<details open><summary><b>🔵 Bluetooth</b> — direct, nothing on PC</summary><br>Tap <b>BLUETOOTH</b>, pair once in Windows Bluetooth settings, steering screen opens. ApexPad remembers your PC.</details>
+<details><summary><b>📶 Wi-Fi</b> — PC file inside app</summary><br>Tap <b>WI-FI</b> → <b>Send PC file</b> or <b>Download PC file</b> → run <code>START.bat</code> on PC → <b>Scan PC</b>.</details>
+<details><summary><b>🔌 Wired</b> — USB tethering</summary><br>USB cable + USB tethering ON, then same PC-file steps as Wi-Fi.</details>
+<details><summary><b>🎛️ Controls</b></summary><br>DRS · ERS · GEAR+ · GEAR− · PIT · RADIO · MFD · LOOK · DIFF · BIAS · LT brake/reverse · RT throttle. Hold any button to see its working.</details>
 
 ---
 
