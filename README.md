@@ -17,17 +17,32 @@
 
 **Connect → Drive.** No keyboard wrist pain. No extra controller to buy.
 
-[⬇️ Download ApexPad](https://github.com/xorudra/apexpad/releases/latest) ·
-[📸 Screenshots](#-screenshots) ·
-[🎮 Controls](#-controls) ·
-[⚡ Latency](#-latency-honest-numbers) ·
-[❓ FAQ](#-faq)
+<a href="https://github.com/xorudra/apexpad/releases/latest"><img src="https://img.shields.io/badge/⬇_Download-ApexPad.apk-a3e635?style=for-the-badge&labelColor=09090b" alt="Download ApexPad"/></a>
+<a href="#-install-in-1-minute"><img src="https://img.shields.io/badge/🚀_Install-1_minute-18181b?style=for-the-badge&labelColor=09090b&color=27272a" alt="Install"/></a>
+<a href="#-screenshots"><img src="https://img.shields.io/badge/📸_Screenshots-18181b?style=for-the-badge&labelColor=09090b&color=27272a" alt="Screenshots"/></a>
+<a href="#-controls"><img src="https://img.shields.io/badge/🎮_Controls-18181b?style=for-the-badge&labelColor=09090b&color=27272a" alt="Controls"/></a>
+<a href="#-faq"><img src="https://img.shields.io/badge/❓_FAQ-18181b?style=for-the-badge&labelColor=09090b&color=27272a" alt="FAQ"/></a>
+
+<sub><kbd>Bluetooth</kbd> · <kbd>Wi-Fi</kbd> · <kbd>Wired</kbd> · <kbd>Tilt + Touch</kbd> · <kbd>DRS</kbd> <kbd>ERS</kbd> <kbd>GEAR+</kbd> <kbd>GEAR−</kbd> <kbd>PIT</kbd></sub>
 
 </div>
 
 ---
 
 ## ✨ Why ApexPad?
+
+<table>
+  <tr>
+    <td align="center" width="33%"><h3>🔵 Bluetooth direct</h3>Pairs like a real gamepad.<br/><b>Nothing installed on the PC.</b></td>
+    <td align="center" width="33%"><h3>🧭 Tilt + touch</h3>Tilt the phone, use the stick,<br/>or <b>both together</b>.</td>
+    <td align="center" width="33%"><h3>⚡ Fast input</h3>Instant send on touch.<br/><b>No steering smoothing delay.</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><h3>🎛️ Real F1 buttons</h3>DRS · ERS · GEAR+ · GEAR−<br/>PIT · RADIO · MFD · LOOK</td>
+    <td align="center" width="33%"><h3>📶 Wi-Fi &amp; wired</h3>PC receiver file is <b>inside<br/>the app</b> — send it from phone.</td>
+    <td align="center" width="33%"><h3>🔄 Inbuilt updates</h3>App checks GitHub and<br/><b>updates itself</b>.</td>
+  </tr>
+</table>
 
 |  | Feature | What it means |
 |---|---|---|
@@ -53,6 +68,34 @@
 </table>
 
 ---
+
+---
+
+## 🗂️ Explore ApexPad
+
+<details open>
+<summary><b>🔵 Bluetooth</b> — direct, nothing on the PC</summary>
+<br/>
+Tap <b>BLUETOOTH</b> → pair once in Windows Bluetooth settings → steering screen opens. ApexPad remembers your PC and reconnects automatically.
+</details>
+
+<details>
+<summary><b>📶 Wi-Fi</b> — PC file inside the app</summary>
+<br/>
+Tap <b>WI-FI</b> → <b>Send PC file</b> or <b>Download PC file</b> → run <code>START.bat</code> on the PC → <b>Scan PC</b> → pick your PC.
+</details>
+
+<details>
+<summary><b>🔌 Wired</b> — USB cable, lowest latency</summary>
+<br/>
+Connect the USB cable, turn on <b>USB tethering</b>, then follow the same PC-file steps as Wi-Fi.
+</details>
+
+<details>
+<summary><b>🎛️ Controls at a glance</b></summary>
+<br/>
+<b>LT</b> brake / reverse · <b>RT</b> throttle · <b>GEAR+</b> / <b>GEAR−</b> · <b>DRS</b> · <b>ERS</b> · <b>PIT</b> · <b>RADIO</b> · <b>MFD</b> · <b>LOOK</b> · <b>DIFF / MODE / BIAS</b> dials. Hold any button in the app to see its working.
+</details>
 
 ## 🚀 Install in 1 minute
 
