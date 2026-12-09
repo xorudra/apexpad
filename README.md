@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="ApexPad — Your phone. Your F1 wheel." width="100%"/>
+<img src="logo.png" alt="ApexPad logo" width="180"/>
 
 <br/>
 
