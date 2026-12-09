@@ -2,6 +2,8 @@
 
 <img src="banner.png" alt="ApexPad — Your phone. Your F1 wheel." width="100%"/>
 
+<a href="https://xorudra.github.io/apexpad/"><img src="https://img.shields.io/badge/▶_Live_Demo-Interactive_Site-a3e635?style=for-the-badge&labelColor=09090b" alt="Live Demo"/></a>
+
 <br/>
 
 <a href="https://github.com/xorudra/apexpad/releases/latest"><img src="https://img.shields.io/github/v/release/xorudra/apexpad?style=for-the-badge&color=a3e635&labelColor=111827&label=Latest" alt="Latest release"/></a>
