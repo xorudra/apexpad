@@ -2,8 +2,8 @@
 
 ## Connect
 
-Gamepad opens only after connection.
-ApexPad remembers your PC and reconnects.
+Connect to your PC, or open the controller without a connection.
+Bluetooth connects only when you tap a device. No auto-connect.
 
 | Mode | Setup |
 |:--|:--|
@@ -19,7 +19,7 @@ ApexPad remembers your PC and reconnects.
 
 <img src="connect.png" alt="Connect screen" width="100%"/>
 
-**Connect**— Bluetooth · Wi-Fi · Wired · Update
+**Connect**— Bluetooth · Wi-Fi · Wired
 
 <img src="steering.png" alt="F1 steering screen" width="100%"/>
 
@@ -34,13 +34,16 @@ ApexPad remembers your PC and reconnects.
 - **Tilt + touch**— tilt the phone, use the stick, or both
 - **Fast input**— instant send on touch, no steering smoothing
 - **Real F1 buttons**— <kbd>DRS</kbd> <kbd>ERS</kbd> <kbd>GEAR+</kbd> <kbd>GEAR−</kbd> <kbd>PIT</kbd> <kbd>RADIO</kbd>
-- **Analog pedals**— LT brake / reverse, RT throttle
+- **Hold pedals**— LT brake / reverse, RT throttle. Hold for full, release for instant zero
+- **F1 LED line**— green, red and blue line on the middle card matches throttle
+- **Fullscreen**— front screen and controller fit the entire display
+- **Calibration + Custom HUD**— per-device gyro/sensor calibration, move and resize controls
 - **Inbuilt updates**— checks GitHub on open, updates itself
 
 <details open>
-<summary><b> Hold-to-learn</b></summary>
+<summary><b> Calibration and Custom HUD</b></summary>
 
-Hold any button on the steering screen and ApexPad shows its working. First-connect popup included, with <b>Don’t show me again</b>.
+Open the menu inside the controller for steering mode, sensitivity, calibration and Custom HUD. Calibration samples gyro and sensors on your device. Custom HUD lets you move and resize the main controls.
 </details>
 
 <details>
@@ -64,7 +67,7 @@ Bluetooth mode is a generic gamepad. For Steam games, enable <b>Steam Input</b> 
 1. Download [`ApexPad.apk`](https://github.com/xorudra/apexpad/releases/latest/download/ApexPad.apk)
 2. Install on Android phone
 3. Open ApexPad, tap **BLUETOOTH**
-4. Windows Bluetooth, **Add device**, select **ApexPad**
+4. Tap your PC in the scan list and pair
 5. Steering screen opens. **Drive.**
 
 ---
@@ -86,8 +89,8 @@ Bluetooth mode is a generic gamepad. For Steam games, enable <b>Steam Input</b> 
 |---|---|
 | **Tilt / Left stick**| Steering |
 | **Right stick**| Camera / look |
-| **LT · BRAKE / REV**| Analog brake / reverse |
-| **RT · THROTTLE**| Analog throttle |
+| **LT · BRAKE / REV**| Hold for full brake / reverse |
+| **RT · THROTTLE**| Hold for full throttle |
 | **GEAR+**/ **GEAR−**| Gear up / down |
 | **DRS**| Open rear wing |
 | **ERS**| Electric power boost |
@@ -98,7 +101,7 @@ Bluetooth mode is a generic gamepad. For Steam games, enable <b>Steam Input</b> 
 | **DIFF / MODE / BIAS**| Setup dials |
 | **Menu**| TOUCH · TILT · BOTH · INVERT |
 
-> **Hold any button** to see its working inside the app.
+> Steering, sensitivity, calibration and Custom HUD are in the controller menu.
 
 ---
 
@@ -117,9 +120,9 @@ Zero latency is not physically possible on any controller. ApexPad sends input i
 ---
 
 ## Inbuilt updates
-- Auto-checks when the app opens
-- **UPDATE** button on the connect screen
+- Auto-checks when the app opens, no update button
 - Downloads new `ApexPad.apk` from GitHub Releases
+- Android asks for one tap on Install. No delete or reinstall needed
 - PC file inside the app updates with it
 
 ---
@@ -154,8 +157,8 @@ Android 9+ phone with Bluetooth and a Windows PC. Wi-Fi needs the same network; 
 
 ## Roadmap
 - [x] Bluetooth HID gamepad, direct to PC
-- [x] F1 wheel UI, dials, analog pedals
-- [x] Tilt + touch, hold-to-learn
+- [x] F1 wheel UI, dials, hold pedals, LED throttle line
+- [x] Tilt + touch, calibration, Custom HUD, fullscreen
 - [x] Wi-Fi / wired, PC file inside app
 - [x] Inbuilt updates
 - [ ] More layouts
