@@ -17,11 +17,11 @@ Bluetooth connects only when you tap a device. No auto-connect.
 
 <div align="center">
 
-<img src="connect.png" alt="Connect screen" width="100%"/>
+<img src="connect-v16.png" alt="Connect screen" width="100%"/>
 
 **Connect**— Bluetooth · Wi-Fi · Wired
 
-<img src="steering.png" alt="F1 steering screen" width="100%"/>
+<img src="steering-v16.png" alt="F1 steering screen" width="100%"/>
 
 **Drive**— F1 wheel · sticks · pedals · dials
 
