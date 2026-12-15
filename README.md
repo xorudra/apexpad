@@ -39,7 +39,7 @@ Bluetooth connects only when you tap a device. No auto-connect.
 - **Fullscreen**— front screen and controller fit the entire display
 - **Calibration + Custom HUD**— per-device gyro/sensor calibration, move and resize controls
 - **Inbuilt updates**— checks GitHub on open, updates itself
-- **Button sync + turns (v1.7)**— quick taps always register; sensitivity slider now controls tilt steering too
+- **Button sync + turns (v1.8)**— quick taps always register; sensitivity slider now controls tilt steering too
 - **Stable connection (v1.6)**— fixed disconnect after a few seconds on Wi-Fi and Bluetooth
 - **Black UI**— pure black screens, middle LED line glows at full throttle
 
@@ -164,7 +164,7 @@ Android 9+ phone with Bluetooth and a Windows PC. Wi-Fi needs the same network; 
 - [x] Tilt + touch, calibration, Custom HUD, fullscreen
 - [x] Wi-Fi / wired, PC file inside app
 - [x] Inbuilt updates
-- [x] v1.7 button sync + turn sensitivity
+- [x] v1.8 button sync + turn sensitivity
 - [x] v1.6 stable connection fix, black UI
 - [ ] More layouts
 - [ ] Per-game profiles
