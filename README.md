@@ -17,11 +17,11 @@ Bluetooth connects only when you tap a device. No auto-connect.
 
 <div align="center">
 
-<img src="connect-v19.png" alt="Connect screen" width="100%"/>
+<img src="connect-v110.png" alt="Connect screen" width="100%"/>
 
 **Connect**— Bluetooth · Wi-Fi · Wired
 
-<img src="steering-v19.png" alt="F1 steering screen" width="100%"/>
+<img src="steering-v110.png" alt="F1 steering screen" width="100%"/>
 
 **Drive**— F1 wheel · sticks · pedals · dials
 
@@ -39,6 +39,7 @@ Bluetooth connects only when you tap a device. No auto-connect.
 - **Fullscreen**— front screen and controller fit the entire display
 - **Calibration + Custom HUD**— per-device gyro/sensor calibration, move and resize controls
 - **Inbuilt updates**— checks GitHub on open, updates itself
+- **Live latency (v1.10)**— network icon with live ms on the driving screen. Wi-Fi/Wired shows real measured round-trip; Bluetooth shows a typical ~7-15 ms range (HID has no reply path, so no fake precise number). Green good, yellow ok, red bad
 - **Deep fix (v1.9)**— Bluetooth first and tap-only, never auto-connects; button release instant after long holds; calibration deadzone honoured; L3/R3 needs deliberate hold; update asks before downloading
 - **Button sync + turns (v1.8)**— quick taps always register; sensitivity slider now controls tilt steering too
 - **Stable connection (v1.6)**— fixed disconnect after a few seconds on Wi-Fi and Bluetooth
@@ -166,6 +167,7 @@ Android 9+ phone with Bluetooth and a Windows PC. Wi-Fi needs the same network; 
 - [x] Wi-Fi / wired, PC file inside app
 - [x] Inbuilt updates
 - [x] v1.9 deep diagnosis fixes
+- [x] v1.10 live latency icon
 - [x] v1.8 button sync + turn sensitivity
 - [x] v1.6 stable connection fix, black UI
 - [ ] More layouts
