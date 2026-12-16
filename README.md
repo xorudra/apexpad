@@ -17,11 +17,11 @@ Bluetooth connects only when you tap a device. No auto-connect.
 
 <div align="center">
 
-<img src="connect-v112.png" alt="Connect screen" width="100%"/>
+<img src="connect-v115.png" alt="Connect screen" width="100%"/>
 
 **Connect**— Bluetooth · Wi-Fi · Wired
 
-<img src="steering-v112.png" alt="F1 steering screen" width="100%"/>
+<img src="steering-v115.png" alt="F1 steering screen" width="100%"/>
 
 **Drive**— F1 wheel · sticks · pedals · dials
 
@@ -39,6 +39,7 @@ Bluetooth connects only when you tap a device. No auto-connect.
 - **Fullscreen**— front screen and controller fit the entire display
 - **Calibration + Custom HUD**— per-device gyro/sensor calibration, move and resize controls
 - **Inbuilt updates**— checks GitHub on open, updates itself
+- **Lowest latency (v1.15)**— Bluetooth QoS requests 6.25 ms first (11.25 ms HID fallback), anti-sniff heartbeat, gyro lead prediction, Wi-Fi UDP fast path with binary frames (new PC file required for UDP; old receiver still works), shorter tap latches, receiver 1 ms timer + above-normal priority. App-side delay about 1-2 ms; remaining delay is Bluetooth interval, Wi-Fi round-trip and game polling
 - **Gyro fix (v1.12)**— heavy gyro issues fixed: level reads straight (uncalibrated no longer full lock), full roll-rate fusion for pitched gaming hold, sensors off main thread, calibration tap-settle + stillness gate, drift re-learn, calmer centre curve
 - **Auto-update every open (v1.11)**— missed update shows again on next open/resume, no snooze hiding it. Lower latency: 4 ms axis/sensor stream
 - **Live latency (v1.10)**— network icon with live ms on the driving screen. Wi-Fi/Wired shows real measured round-trip; Bluetooth shows a typical ~7-15 ms range (HID has no reply path, so no fake precise number). Green good, yellow ok, red bad
@@ -118,9 +119,9 @@ Zero latency is not physically possible on any controller. ApexPad sends input i
 
 | Connection | Latency |
 |---|---|
-| Wired | ~2–5 ms best · ~5–10 ms typical |
-| Wi-Fi | ~3–8 ms best · ~8–20 ms typical |
-| Bluetooth | ~8–15 ms best · ~15–30 ms typical |
+| Wired | ~7–10 ms estimated frame-visible |
+| Wi-Fi | ~8–12 ms estimated frame-visible on a good LAN |
+| Bluetooth | ~11–18 ms estimated frame-visible |
 
 *Depends on phone, PC hardware, distance and interference.*
 
@@ -170,6 +171,7 @@ Android 9+ phone with Bluetooth and a Windows PC. Wi-Fi needs the same network; 
 - [x] Inbuilt updates
 - [x] v1.9 deep diagnosis fixes
 - [x] v1.10 live latency icon
+- [x] v1.15 lowest latency (Bluetooth QoS, gyro prediction, Wi-Fi UDP)
 - [x] v1.12 heavy gyro fix
 - [x] v1.11 update every open + lower latency
 - [x] v1.8 button sync + turn sensitivity
