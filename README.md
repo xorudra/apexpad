@@ -17,11 +17,11 @@ Bluetooth connects only when you tap a device. No auto-connect.
 
 <div align="center">
 
-<img src="connect-v120.png" alt="Connect screen" width="100%"/>
+<img src="connect-v121.png" alt="Connect screen" width="100%"/>
 
 **Connect**— Bluetooth · Wi-Fi · Wired
 
-<img src="steering-v120.png" alt="F1 steering screen" width="100%"/>
+<img src="steering-v121.png" alt="F1 steering screen" width="100%"/>
 
 **Drive**— F1 wheel · sticks · pedals · dials
 
@@ -39,6 +39,7 @@ Bluetooth connects only when you tap a device. No auto-connect.
 - **Fullscreen**— front screen and controller fit the entire display
 - **Calibration + Custom HUD**— per-device gyro/sensor calibration, move and resize controls
 - **Inbuilt updates**— checks GitHub on open, updates itself
+- **Gyro estimator replaced (v1.21)**— steering now uses game-rotation-vector twist about the screen normal relative to a captured centre, fused with raw gyro. Works upright, pitched back and flat; calibration accepts any stable hold (no level gate) and centre auto-captures when you open the controller holding still. Gravity can only correct small drift, never yank steering to one side. App update only; PC file unchanged
 - **Direct wired USB (v1.20)**— tap WIRED: app detects the USB cable link, opens USB tethering settings if needed, scans only the cable network, and opens pairing directly when one PC is found. No router or Wi-Fi needed
 - **Gyro flip fix (v1.19)**— sensorLandscape so reverse-landscape hold cannot read 180 degrees/full lock; any flip re-seeds from gravity; flat-hold calibration rejected; pitched-hold drift correction floored
 - **Auto-assign + gyro centre + touch sensitivity (v1.18)**— F1 buttons now also press the standard Xbox button doing that job (GEAR+=A, DRS/PIT=Y, ERS/K1=LB, RADIO=RB, MFD=B) on Bluetooth and Wi-Fi, axis order corrected to standard Xbox order, digital LT/RT added, MODE no longer invisible Guide. Gyro centre beyond 12 degrees is discarded/rejected so steering cannot sit full one side. Touch stick needs less travel and sensitivity is stronger; resting thumb no longer dilutes tilt. New PC file required. Bluetooth: remove ApexPad on Windows and re-pair once (descriptor changed)
@@ -177,6 +178,7 @@ Android 9+ phone with Bluetooth and a Windows PC. Wi-Fi needs the same network; 
 - [x] v1.9 deep diagnosis fixes
 - [x] v1.10 live latency icon
 - [x] v1.15 lowest latency (Bluetooth QoS, gyro prediction, Wi-Fi UDP)
+- [x] v1.21 gyro estimator replaced (twist centre, any-hold calibration)
 - [x] v1.20 direct wired USB
 - [x] v1.19 gyro flip/flat-hold fix
 - [x] v1.18 auto-assign keys, gyro centre, touch sensitivity
