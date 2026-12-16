@@ -17,11 +17,11 @@ Bluetooth connects only when you tap a device. No auto-connect.
 
 <div align="center">
 
-<img src="connect-v117.png" alt="Connect screen" width="100%"/>
+<img src="connect-v118.png" alt="Connect screen" width="100%"/>
 
 **Connect**— Bluetooth · Wi-Fi · Wired
 
-<img src="steering-v117.png" alt="F1 steering screen" width="100%"/>
+<img src="steering-v118.png" alt="F1 steering screen" width="100%"/>
 
 **Drive**— F1 wheel · sticks · pedals · dials
 
@@ -39,6 +39,7 @@ Bluetooth connects only when you tap a device. No auto-connect.
 - **Fullscreen**— front screen and controller fit the entire display
 - **Calibration + Custom HUD**— per-device gyro/sensor calibration, move and resize controls
 - **Inbuilt updates**— checks GitHub on open, updates itself
+- **Auto-assign + gyro centre + touch sensitivity (v1.18)**— F1 buttons now also press the standard Xbox button doing that job (GEAR+=A, DRS/PIT=Y, ERS/K1=LB, RADIO=RB, MFD=B) on Bluetooth and Wi-Fi, axis order corrected to standard Xbox order, digital LT/RT added, MODE no longer invisible Guide. Gyro centre beyond 12 degrees is discarded/rejected so steering cannot sit full one side. Touch stick needs less travel and sensitivity is stronger; resting thumb no longer dilutes tilt. New PC file required. Bluetooth: remove ApexPad on Windows and re-pair once (descriptor changed)
 - **Update check fix (v1.17)**— in-app update no longer depends on the rate-limited GitHub API that could silently fail on shared networks; it uses the releases redirect, re-checks every 3 minutes while open, and a deferred prompt re-appears when dialogs close. If an older version does not show the update, install the APK from the latest release once manually. App update only; PC file unchanged
 - **Gyro centre + calibration fix (v1.16)**— fixed steering tilting to one side and calibration not working: display rotation now tracked live (stale rotation read level as ±90°), absurd saved centres auto-reset, calibration uses median centre with realistic hand-held gates, full 3-axis gyro bias correction. App update only; PC file unchanged
 - **Lowest latency (v1.15)**— Bluetooth QoS requests 6.25 ms first (11.25 ms HID fallback), anti-sniff heartbeat, gyro lead prediction, Wi-Fi UDP fast path with binary frames (new PC file required for UDP; old receiver still works), shorter tap latches, receiver 1 ms timer + above-normal priority. App-side delay about 1-2 ms; remaining delay is Bluetooth interval, Wi-Fi round-trip and game polling
@@ -174,6 +175,7 @@ Android 9+ phone with Bluetooth and a Windows PC. Wi-Fi needs the same network; 
 - [x] v1.9 deep diagnosis fixes
 - [x] v1.10 live latency icon
 - [x] v1.15 lowest latency (Bluetooth QoS, gyro prediction, Wi-Fi UDP)
+- [x] v1.18 auto-assign keys, gyro centre, touch sensitivity
 - [x] v1.17 update check fix
 - [x] v1.16 gyro centre + calibration fix
 - [x] v1.12 heavy gyro fix
