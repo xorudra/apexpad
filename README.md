@@ -7,7 +7,7 @@ Bluetooth connects only when you tap a device. No auto-connect.
 
 | Mode | Setup |
 |:--|:--|
-| **Bluetooth**| Pair once in Windows. Nothing installed on PC. |
+| **Bluetooth**| Pair once in Windows. Nothing installed on PC. Optional: `START.bat` → press **B** for the Bluetooth helper (checks radio/pairing, opens Windows Bluetooth Settings / Game Controllers). |
 | **Wi-Fi**| Send PC file from inside the app. |
 | **Wired**| USB cable direct to PC + USB tethering ON + PC file. No Wi-Fi/router. Lowest latency. |
 
@@ -17,11 +17,11 @@ Bluetooth connects only when you tap a device. No auto-connect.
 
 <div align="center">
 
-<img src="connect-v121.png" alt="Connect screen" width="100%"/>
+<img src="connect-v122.png" alt="Connect screen" width="100%"/>
 
 **Connect**— Bluetooth · Wi-Fi · Wired
 
-<img src="steering-v121.png" alt="F1 steering screen" width="100%"/>
+<img src="steering-v122.png" alt="F1 steering screen" width="100%"/>
 
 **Drive**— F1 wheel · sticks · pedals · dials
 
@@ -39,6 +39,7 @@ Bluetooth connects only when you tap a device. No auto-connect.
 - **Fullscreen**— front screen and controller fit the entire display
 - **Calibration + Custom HUD**— per-device gyro/sensor calibration, move and resize controls
 - **Inbuilt updates**— checks GitHub on open, updates itself
+- **Real Wi-Fi ping + wired fixes + Bluetooth helper (v1.22)**— the live ms on Wi-Fi/Wired now measures the actual UDP input path (receiver ack echoes each frame) instead of a 1-second TCP ping that inflated and stuck after spikes; axis flooding capped so input no longer queues behind its own noise (high ping), button edges still instant. Wired USB scan fixed across phone makers (rndis/usb/ncm/eth tether interfaces, manual PC-IP entry, wired address shown first on PC). `START.bat` now opens a menu: Enter = Wi-Fi/Wired receiver (virtual Xbox pad + rumble), **B** = Bluetooth helper (read-only check of radio/service/paired devices, opens Windows Bluetooth Settings and Game Controllers, never pairs or installs anything, and does not start the receiver so games never see two pads), Q = quit. New PC file required (inside the app and in the release)
 - **Gyro estimator replaced (v1.21)**— steering now uses game-rotation-vector twist about the screen normal relative to a captured centre, fused with raw gyro. Works upright, pitched back and flat; calibration accepts any stable hold (no level gate) and centre auto-captures when you open the controller holding still. Gravity can only correct small drift, never yank steering to one side. App update only; PC file unchanged
 - **Direct wired USB (v1.20)**— tap WIRED: app detects the USB cable link, opens USB tethering settings if needed, scans only the cable network, and opens pairing directly when one PC is found. No router or Wi-Fi needed
 - **Gyro flip fix (v1.19)**— sensorLandscape so reverse-landscape hold cannot read 180 degrees/full lock; any flip re-seeds from gravity; flat-hold calibration rejected; pitched-hold drift correction floored
@@ -63,7 +64,7 @@ Open the menu inside the controller for steering mode, sensitivity, calibration 
 <details>
 <summary><b> Wi-Fi / Wired PC file</b></summary>
 
-The PC receiver file is <b>inside the app</b>. Tap <b>WI-FI</b> or <b>WIRED</b> → <b>Send PC file</b> / <b>Download PC file</b> → run <code>START.bat</code> on PC → <b>Scan PC</b>.<br><b>Wired:</b> connect USB cable phone to PC → tap <b>WIRED</b> → turn <b>USB tethering</b> ON if asked → run <code>START.bat</code> → tap <b>WIRED</b> again → enter pairing code.
+The PC receiver file is <b>inside the app</b>. Tap <b>WI-FI</b> or <b>WIRED</b> → <b>Send PC file</b> / <b>Download PC file</b> → run <code>START.bat</code> on PC → press Enter (Wi-Fi/Wired) → <b>Scan PC</b>. Press <b>B</b> in START.bat instead for the Bluetooth helper.<br><b>Wired:</b> connect USB cable phone to PC → tap <b>WIRED</b> → turn <b>USB tethering</b> ON if asked → run <code>START.bat</code> → tap <b>WIRED</b> again → enter pairing code.
 </details>
 
 <details>
@@ -178,6 +179,7 @@ Android 9+ phone with Bluetooth and a Windows PC. Wi-Fi needs the same network; 
 - [x] v1.9 deep diagnosis fixes
 - [x] v1.10 live latency icon
 - [x] v1.15 lowest latency (Bluetooth QoS, gyro prediction, Wi-Fi UDP)
+- [x] v1.22 real Wi-Fi ping (UDP ack RTT), wired USB scan fixes, START.bat Bluetooth helper
 - [x] v1.21 gyro estimator replaced (twist centre, any-hold calibration)
 - [x] v1.20 direct wired USB
 - [x] v1.19 gyro flip/flat-hold fix
