@@ -17,11 +17,11 @@ Bluetooth connects only when you tap a device. No auto-connect.
 
 <div align="center">
 
-<img src="connect-v125.png" alt="Connect screen" width="100%"/>
+<img src="connect-v126.png" alt="Connect screen" width="100%"/>
 
 **Connect**— Bluetooth · Wi-Fi · Wired
 
-<img src="steering-v125.png" alt="F1 steering screen" width="100%"/>
+<img src="steering-v126.png" alt="F1 steering screen" width="100%"/>
 
 **Drive**— F1 wheel · sticks · pedals · dials
 
@@ -39,6 +39,7 @@ Bluetooth connects only when you tap a device. No auto-connect.
 - **Fullscreen**— front screen and controller fit the entire display
 - **Calibration + Custom HUD**— per-device gyro/sensor calibration, move and resize controls
 - **Inbuilt updates**— checks GitHub on open, updates itself
+- **Audit fixes (v1.26)**— exact Steam Input steps (global generic + per-game override) in README, PC helper (press **T**) and README-FIRST; `START.bat` reports every failure code instead of silently closing, checks its files exist, rejects unknown options; gyro auto-centre gates loosened (still 300 ms within 5°) with a 5 s fallback capture that seeds the gravity offset so levelling returns to zero (steering can no longer stay dead waiting for a perfect hold); Wi-Fi/Wired TEST MODE now shows on the phone (status + toast + buzz) and web page, not only on PC. New PC file required.
 - **Gyro/Bluetooth/menu repair (v1.25)**— gyro centre is gravity-gated so a rolled pose cannot become centre, calibration rejects settling rotation and uses last-window centre, Bluetooth uses safe QoS with session-race fixes, START.bat menu waits for typed choice (B then Enter). New PC file required.
 - **Audited repair (v1.24)**— Bluetooth and Wi-Fi sessions are now mutually exclusive, Wi-Fi certificate is pinned per PC after first connect (a changed certificate is blocked), gyro centre falls back safely when reasonably still, gravity anchor follows your captured centre, update prompts survive driving and installer returns, Bluetooth scan list never rebuilds under your finger, receiver stuck-button, pairing-code rotation after mass guessing, connection caps and certificate fixes. New PC file required.
 - **Deep repair (v1.23)**— fixed auth parsing so binary+UDP fast path and real ping actually activate, added CHANGE_WIFI_STATE so low-latency Wi-Fi lock works, pedals no longer flood packets, wired bind fallback + honest already-connected message, gyro still-gated centre (no forced wrong centre), calibration movement rejection, Bluetooth OIL/DIFF/BIAS auto-assign to D-pad, stale input reset, updater no duplicate chains / corrupt cache cleared. New PC file required.
@@ -73,7 +74,12 @@ The PC receiver file is <b>inside the app</b>. Tap <b>WI-FI</b> or <b>WIRED</b> 
 <details>
 <summary><b> Steam Input</b></summary>
 
-Bluetooth mode is a generic gamepad. For Steam games, enable <b>Steam Input</b> for Xbox-style auto-mapping. Extra F1 buttons may need one-time assignment in game settings.
+Bluetooth mode is a <b>generic HID gamepad</b>, not a virtual Xbox pad, so Steam needs <b>both</b> switches (one time):
+1. Connect ApexPad over Bluetooth first, keep it connected.
+2. Steam → <b>Settings → Controller</b> → turn ON <b>Enable Steam Input for generic controllers</b>. ApexPad should appear in detected controllers.
+3. Library → right-click the game → <b>Properties → Controller</b> → set override to <b>Enable Steam Input</b> (not default). Repeat per game — each game has its own override.
+4. Launch the game <b>from Steam</b> (overlay on: Settings → In Game). In game pick the Xbox/Steam controller; assign steering/brake/throttle once if asked. Extra F1 buttons may need one-time assignment.
+Still ignored? Fully quit the game, re-check step 3, relaunch. Double inputs? That game reads the generic pad natively — set its override back to <b>Disable Steam Input</b>. Non-Steam game: Games → Add a Non-Steam Game, then step 3 on it — or use Wi-Fi/Wired (real virtual Xbox pad, no Steam switches). Same steps in the PC helper: `START.bat` → **B** → **T**.
 </details>
 
 ---
@@ -163,7 +169,7 @@ Not for Bluetooth. Wi-Fi and wired use a receiver file built inside the app — 
 <details>
 <summary><b>Which games work?</b></summary>
 
-Any PC game that accepts a gamepad, designed around F1 controls. On Steam, enable Steam Input for auto-mapping.
+Any PC game that accepts a gamepad, designed around F1 controls. On Steam over Bluetooth, enable Steam Input for generic controllers AND set the game's Properties → Controller override to Enable Steam Input (see Steam Input above).
 </details>
 
 <details>
@@ -189,6 +195,7 @@ Android 9+ phone with Bluetooth and a Windows PC. Wi-Fi needs the same network; 
 - [x] v1.9 deep diagnosis fixes
 - [x] v1.10 live latency icon
 - [x] v1.15 lowest latency (Bluetooth QoS, gyro prediction, Wi-Fi UDP)
+- [x] v1.26 audit fixes: Steam steps, START.bat failure reporting, gyro fallback capture, phone TEST MODE signal
 - [x] v1.25 gyro/Bluetooth/START menu repair
 - [x] v1.24 audited repair: mutually exclusive sessions, TLS pinning, gyro centre fallback, receiver hardening
 - [x] v1.23 deep repair: UDP fast path actually activates (auth parse fix), Wi-Fi low-latency lock permission, gyro centre/calibration, Bluetooth OIL/DIFF/BIAS auto-assign, updater reliability
